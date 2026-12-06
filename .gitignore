@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local downloaded raw books, per-book staged JSONL, Stage B checkpoints, & built SQLite database
+data/raw/
+data/staged/
+data/stage_b/
+data/*.db
+data/*.db.building
+data/*.db-wal
+data/*.db-shm
+data/*.zip
+
+# Transient parallel subagent shard files
+researches/*/work/
+
+# OS & temporary noise
+Thumbs.db
+.DS_Store
+*.tmp
